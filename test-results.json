@@ -1,0 +1,27 @@
+{
+  "exercises": [
+    {
+      "name": "Ejercicio 6 - Metadatos",
+      "passed": 17,
+      "total": 17,
+      "score": 45,
+      "maxScore": 45,
+      "success": true
+    },
+    {
+      "name": "Ejercicio 7 - Metadatos y Favicon",
+      "passed": 21,
+      "total": 21,
+      "score": 55,
+      "maxScore": 55,
+      "success": true
+    }
+  ],
+  "summary": {
+    "totalPassed": 38,
+    "totalTests": 38,
+    "totalScore": 100,
+    "totalMaxScore": 100,
+    "percentage": 100
+  }
+}
